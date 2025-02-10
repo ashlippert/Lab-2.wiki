@@ -41,12 +41,13 @@
 <br>
 <figcaption style="font-size: 16px; text-align: center;"> Figure 2: Soldering Technique used by our lab group to solder the series circuit. Retrieved from TechSpray. </figcaption>
 
+
 <br>
 
    The resistors were soldered by placing the soldering iron on the designated solder point, then after a couple seconds, introducing the solder material to the same point. Once the solder is liquefied, the iron was used to ensure the solder is in the appropriate location and covering the resistor leads. The same process was used for each resistor lead. Each partner performed 3 resistor lead solders on the protoboard. Additionally, one end of two separate wires were soldered to the terminals of R1 and R3 for DCPS connection. The finished soldered series circuit is provided in the figure below. 
 
    <div align="center">
-  <img src="![https://github.com/user-attachments/assets/413cc0c5-ea1c-4aa9-a10b-b0bfe5e35836" alt="Top View of Soldered Series Circuit" width="400"/>
+  <img src="https://github.com/user-attachments/assets/413cc0c5-ea1c-4aa9-a10b-b0bfe5e35836" alt="Top View of Soldered Series Circuit" width="400"/>
 <br>
   <figcaption style="font-size: 16px; text-align: center;"> Figure 3: Top view of soldered series resistor circuit. </figcaption>
 
@@ -72,7 +73,7 @@
    No soldering is necessary for this circuit, but verification of the DCPS voltage output was performed using the DMM to ensure the voltage is within .1V of the expected output. Once assembled, the circuit should look like the following:
 
    <div align="center">
-  <img src="![Lab2Circuit2](https://github.com/user-attachments/assets/597d69bd-2b53-43ee-916b-f3644e0ede8e)" alt="Assembled parallel resistor circuit" width="400">
+  <img src="https://github.com/user-attachments/assets/597d69bd-2b53-43ee-916b-f3644e0ede8e" alt="Assembled parallel resistor circuit" width="400">
   <p><b>Figure 5:</b> Assembled parallel resistor circuit for part 2.1 and 2.2 of this lab.</p>
 </div>
 
@@ -82,7 +83,7 @@
    Thevenin’s Theorem states that all linear circuits can be expressed as a circuit with one equivalent voltage source and one equivalent resistance. To create the Thevenin equivalent circuit, remove R5 from the parallel circuit assembled in the previous step of Objective 2. The schematic for the Thevenin circuit is shown in Figure 6 below.
 
    <div align="center">
-  <img src="![Schematic3](https://github.com/user-attachments/assets/fbbb8eed-8e6c-4acc-805c-082b84bc9dc1)" alt="Thevenin circuit" width="400">
+  <img src="https://github.com/user-attachments/assets/fbbb8eed-8e6c-4acc-805c-082b84bc9dc1" alt="Thevenin circuit" width="400">
   <p><b>Figure 6:</b> Thevenin equivalent circuit schematic.</p>
 
 </div>
@@ -90,7 +91,7 @@
    When assembled, the Thevenin circuit should resemble the image below.
 
    <div align="center">
-  <img src="![Lab2Circuit3](https://github.com/user-attachments/assets/5af5d1d8-2de2-49b8-ab32-6b469ad4e38b)" alt="Assembled Thevenin circuit" width="400">
+  <img src="https://github.com/user-attachments/assets/5af5d1d8-2de2-49b8-ab32-6b469ad4e38b" alt="Assembled Thevenin circuit" width="400">
   <p><b>Figure 5:</b> Assembled Thevenin resistor circuit for part 2.3 of this lab.</p>
 </div>
 

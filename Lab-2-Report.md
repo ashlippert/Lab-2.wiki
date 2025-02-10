@@ -1,14 +1,18 @@
 ## Lab 2: For Good Measure
 
-## Authors: Ashlyn Lippert and Seth Daniel
+## Authors 
 
-## Date: February 9th, 2025
+Ashlyn Lippert and Seth Daniel
 
-## Introduction:
+## Date
+
+February 9th, 2025
+
+## Introduction
    The goal of this project was to analyze electrical circuits by applying fundamental circuit laws, including Kirchhoff’s Voltage Law (KVL), Kirchhoff’s Current Law (KCL), and Ohm’s Law. The analysis also incorporated Thevenin’s and Norton’s theorems, along with the superposition principle, to simplify complex circuit calculations. Additionally, the project required hands-on circuit assembly and soldering, reinforcing practical skills essential for electrical and electronic work.
    As part of this project, a series circuit was soldered and a prototype parallel circuit was assembled to experimentally verify theoretical principles. Measurements of voltage and current were taken using appropriate instruments, and the collected data was compared against theoretical predictions based on circuit laws. The soldering process provided valuable hands-on experience, highlighting the importance of precision in electronic assembly. Overall, the project enhanced both theoretical understanding and practical skills in electrical circuit analysis.
 
-## Materials:
+## Materials
 1. Soldering station
 2. Solder Protoboard
 3. Small piece of solder
@@ -19,7 +23,7 @@
 8. Breadboard
 9. Additional wires
 
-## Assembly Methods:
+## Assembly Methods
 
 **Objective 1: Learn soldering techniques by building a simple circuit on a solder protoboards**
 
@@ -95,11 +99,12 @@
   <p><b>Figure 5:</b> Assembled Thevenin resistor circuit for part 2.3 of this lab.</p>
 </div>
 
-## Test Equipment:
+## Test Equipment
+
 1. Fluke 87 V DMM
 2. DC Power Supply
    
-## Test Procedures:
+## Test Procedures
 
 **Resistor Measurement**
 

@@ -1,4 +1,4 @@
-## Lab 2: For Good Measure
+# Lab 2: For Good Measure
 
 **Authors:**
 

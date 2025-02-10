@@ -32,22 +32,25 @@
 <br>
 <figcaption style="font-size: 16px; text-align: center;"> Figure 1: Schematic describing the series resistor circuit built for part 1 of this lab. </figcaption>
 
+<br>
 
    Once the circuit was verified to be correct, we used the soldering station set to 640 degrees to solder the resistors to the protoboard. The soldering technique we used can be described by the following diagram from Techspray.
 
- <div align="center">
-  <img src="![SolderDiagram](https://github.com/user-attachments/assets/e18bd5aa-c633-454e-9cf7-5fa1ff410287)" alt="Technique for Soldering" width="400">
-  <p><b>Figure 2:</b> Soldering Technique used by our lab group to solder the series circuit. Retrieved from TechSpray.</p>
-</div>
+<div align= "center">
+<img src="https://github.com/user-attachments/assets/e18bd5aa-c633-454e-9cf7-5fa1ff410287" alt "Technique for Soldering" width="400"/>
+<br>
+<figcaption style="font-size: 16px; text-align: center;"> Figure 2: Soldering Technique used by our lab group to solder the series circuit. Retrieved from TechSpray. </figcaption>
 
+<br>
 
    The resistors were soldered by placing the soldering iron on the designated solder point, then after a couple seconds, introducing the solder material to the same point. Once the solder is liquefied, the iron was used to ensure the solder is in the appropriate location and covering the resistor leads. The same process was used for each resistor lead. Each partner performed 3 resistor lead solders on the protoboard. Additionally, one end of two separate wires were soldered to the terminals of R1 and R3 for DCPS connection. The finished soldered series circuit is provided in the figure below. 
 
    <div align="center">
-  <img src="![CircuitSolder](https://github.com/user-attachments/assets/413cc0c5-ea1c-4aa9-a10b-b0bfe5e35836)" alt="Top View of Soldered Series Circuit" width="400">
-  <p><b>Figure 3:</b> Top view of soldered series resistor circuit.</p>
-</div>
+  <img src="![https://github.com/user-attachments/assets/413cc0c5-ea1c-4aa9-a10b-b0bfe5e35836" alt="Top View of Soldered Series Circuit" width="400"/>
+<br>
+  <figcaption style="font-size: 16px; text-align: center;"> Figure 3: Top view of soldered series resistor circuit. </figcaption>
 
+<br>
 
 **Objective 2: Analyze a circuit to verify Kirchhoff’s Voltage Law (KVL) and Kirchhoff’s Current Law (KCL), and apply Thevenin’s and Superposition Theorems**
 
@@ -61,7 +64,7 @@
    Obtain the following resistors: 4.7 kΩ (R1), 6.8 kΩ (R2), 15 kΩ (R3), 220 kΩ (R5), and 2.2 kΩ (R5 = RL) and verify their resistance value using the DMM. Record the measured resistances in a table. Refer to the schematic given in Figure 4 for assembly instruction.
 
    <div align="center">
-  <img src="![Schematic2](https://github.com/user-attachments/assets/8b7ab9ec-ee73-4ae1-90cb-73f4a3801057)" alt="Schematic 2" width="400">
+  <img src="https://github.com/user-attachments/assets/8b7ab9ec-ee73-4ae1-90cb-73f4a3801057" alt="Schematic 2" width="400">
   <p><b>Figure 4:</b> Parallel resistor circuit schematic.</p>
 </div>
 

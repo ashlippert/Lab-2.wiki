@@ -1,10 +1,10 @@
 ## Lab 2: For Good Measure
 
-## Authors 
+**Authors:**
 
 Ashlyn Lippert and Seth Daniel
 
-## Date
+**Date:**
 
 February 9th, 2025
 

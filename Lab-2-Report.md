@@ -27,10 +27,11 @@
    
    The circuit constructed for this portion of the lab is described by the following schematic in Figure 1. The 1kΩ (R1), 2.2kΩ (R2), and 5.1kΩ (R3) resistors were placed in series on the protoboard, then the leads of the resistors were trimmed down using wire cutters and folded against the protoboard. Be sure to verify the resistor values using the DMM before soldering any resistors into the protoboard.
 
-<div align="center">
-  <img src="![Schematic1](https://github.com/user-attachments/assets/ba343305-14bd-413f-810b-dd71efa915af)" alt="Schematic 1" width="400">
-  <p><b>Figure 1:</b> Schematic describing the series resistor circuit built for part 1 of this lab.</p>
-</div>
+<div align= "center">
+<img src="https://github.com/user-attachments/assets/ba343305-14bd-413f-810b-dd71efa915af" alt "Schematic 1" width="400"/>
+<br>
+<figcaption style="font-size: 16px; text-align: center;"> Figure 1: Schematic describing the series resistor circuit built for part 1 of this lab. </figcaption>
+
 
    Once the circuit was verified to be correct, we used the soldering station set to 640 degrees to solder the resistors to the protoboard. The soldering technique we used can be described by the following diagram from Techspray.
 

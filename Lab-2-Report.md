@@ -35,6 +35,7 @@ February 9th, 2025
 <img src="https://github.com/user-attachments/assets/ba343305-14bd-413f-810b-dd71efa915af" alt "Schematic 1" width="400"/>
 <br>
 <figcaption style="font-size: 16px; text-align: center;"> Figure 1: Schematic describing the series resistor circuit built for part 1 of this lab. </figcaption>
+</div>
 
 <br>
 
@@ -44,7 +45,7 @@ February 9th, 2025
 <img src="https://github.com/user-attachments/assets/e18bd5aa-c633-454e-9cf7-5fa1ff410287" alt "Technique for Soldering" width="400"/>
 <br>
 <figcaption style="font-size: 16px; text-align: center;"> Figure 2: Soldering Technique used by our lab group to solder the series circuit. Retrieved from TechSpray. </figcaption>
-
+</div>
 
 <br>
 
@@ -54,6 +55,7 @@ February 9th, 2025
   <img src="https://github.com/user-attachments/assets/413cc0c5-ea1c-4aa9-a10b-b0bfe5e35836" alt="Top View of Soldered Series Circuit" width="400"/>
 <br>
   <figcaption style="font-size: 16px; text-align: center;"> Figure 3: Top view of soldered series resistor circuit. </figcaption>
+</div>
 
 <br>
 
